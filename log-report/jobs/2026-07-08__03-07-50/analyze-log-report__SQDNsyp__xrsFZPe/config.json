@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "C:\\Users\\USER\\AppData\\Local\\Temp\\harbor-analyze-jblv3hdy\\analyze-log-report__SQDNsyp"
+    },
+    "trial_name": "analyze-log-report__SQDNsyp__xrsFZPe",
+    "trials_dir": "C:\\Users\\USER\\Downloads\\fix-task-broken\\log-report\\jobs\\2026-07-08__03-07-50",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "haiku"
+    },
+    "job_id": "76fe2e18-c3f7-4dda-a3ec-d3dc757eeb24"
+}

@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "trial_name": "log-report__SQDNsyp",
+      "summary": null,
+      "checks": {},
+      "cost_usd": null,
+      "error": "Analyze trial failed with NonZeroAgentExitCodeError: Command failed (exit 130): if command -v apk &> /dev/null; then  apk add --no-cache curl bash nodejs npm procps; elif command -v apt-get &> /dev/null; then  apt-get update && apt-get install -y curl procps; elif command -v yum &> /dev/null; then  yum install -y curl procps-ng; else  echo \"Warning: No known package manager found, assuming curl is available\" >&2; fi\nstdout: Hit:1 http://deb.debian.org/debian trixie InRelease\nGet:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]\nGet:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]\nGet:4 http://deb.debian.org/debian trixie/main amd64 Packages [9671 kB]\nGet:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [5412 B]\n\n\nstderr: None\nTrial artifacts: C:\\Users\\USER\\Downloads\\fix-task-broken\\log-report\\jobs\\2026-07-08__03-07-50\\analyze-log-report__SQDNsyp__xrsFZPe"
+    }
+  ]
+}

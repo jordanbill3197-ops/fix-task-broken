@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783475326.6502159,
+            "stop": 1783475326.696702
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_criterion_1_total_requests",
+                "status": "passed",
+                "duration": 0.0011239010000281269,
+                "start": 1783475326.6775992,
+                "stop": 1783475326.6793988,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_2_unique_ips",
+                "status": "passed",
+                "duration": 0.000755220999053563,
+                "start": 1783475326.6797104,
+                "stop": 1783475326.6809907,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_3_popular_page",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.000939461000598385,
+                "start": 1783475326.6812584,
+                "stop": 1783475326.6960995,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_criterion_3_popular_page():\n        \"\"\"Verifies Criterion 3: 'popular_page' - The absolute path of the most frequently requested page.\"\"\"\n        expected = get_ground_truth()\n        actual = load_agent_report()\n>       assert \"popular_page\" in actual, \"Missing key: popular_page\"\nE       AssertionError: Missing key: popular_page\nE       assert 'popular_page' in {'top_path': '/index.html', 'total_requests': 6, 'unique_ips': 3}\n\n/tests/test_outputs.py:50: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

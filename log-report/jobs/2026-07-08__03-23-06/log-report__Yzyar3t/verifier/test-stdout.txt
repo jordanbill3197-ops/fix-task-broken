@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.12, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py F..                                             [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_criterion_1_total_requests ________________________
+
+    def test_criterion_1_total_requests():
+        """Verifies Criterion 1: 'total_requests' - The total number of requests in the log."""
+        expected = get_ground_truth()
+        actual = load_agent_report()
+        assert "total_requests" in actual, "Missing key: total_requests"
+>       assert actual["total_requests"] == expected["total_requests"]
+E       assert 1005 == 6
+
+/tests/test_outputs.py:37: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_criterion_2_unique_ips
+PASSED ../tests/test_outputs.py::test_criterion_3_popular_page
+FAILED ../tests/test_outputs.py::test_criterion_1_total_requests - assert 100...
+========================= 1 failed, 2 passed in 0.08s ==========================
