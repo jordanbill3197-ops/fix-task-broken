@@ -19,7 +19,7 @@ with open("/app/report.json", "w") as out:
         {
             "total_requests": total,
             "unique_ips": len(ips),
-            "popular_page": paths.most_common(1)[0][0],  # <--- Make sure this says popular_page!
+            "top_path": paths.most_common(1)[0][0],
         },
         out,
     )
